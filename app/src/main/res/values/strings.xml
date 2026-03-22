@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+    <string name="channel_name">SMS Forwarder Service</string>
+    <string name="channel_description">Keeps the SMS forwarding service running</string>
+    <string name="notification_title">SMS Forwarder Active</string>
+    <string name="notification_text">Monitoring incoming SMS messages</string>
+    <string name="status_active">Active</string>
+    <string name="status_inactive">Inactive</string>
+    <string name="btn_start">Start Forwarding</string>
+    <string name="btn_stop">Stop Forwarding</string>
+    <string name="label_target_number">Target WhatsApp Number</string>
+    <string name="hint_phone_number">+91XXXXXXXXXX</string>
+    <string name="label_filter_regex">Filter Regex (optional)</string>
+    <string name="hint_filter_regex">e.g. OTP|verification</string>
+    <string name="label_message_log">Message Log</string>
+    <string name="empty_log">No messages forwarded yet</string>
+    <string name="accessibility_service_description">Automates sending messages via WhatsApp by detecting and clicking UI elements.</string>
+</resources>
